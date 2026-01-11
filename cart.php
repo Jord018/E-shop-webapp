@@ -92,7 +92,7 @@ if(isset($_GET['delete_all'])){
          $grand_total += $sub_total;
             };
          };
-         $randomString = generateRandomString(5); 
+         $randomString = generateRandomString(5);
          $insert_total_query = mysqli_query($conn, "INSERT INTO `total` (ref, grand_total) VALUES ('$randomString', '$grand_total')");
          function generateRandomString($length) {
 
